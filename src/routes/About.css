@@ -1,0 +1,14 @@
+.card-wrapper__about {
+    flex-wrap: nowrap;
+    gap: 16px;
+    height: 150px;
+    margin-top: 10px;
+  }
+  
+  .card__about {
+    margin-top: 15px;
+  }
+  
+  .card-text-heading__about {
+    font-weight: 600;
+  }

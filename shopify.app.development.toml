@@ -1,0 +1,33 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "3401202875a0436b9aa12bc9c60ab880"
+name = "disputer-dev"
+application_url = "https://landscapes-theology-comic-fire.trycloudflare.com"
+embedded = true
+
+[webhooks]
+api_version = "2025-04"
+
+[[webhooks.subscriptions]]
+topics = [ "app/uninstalled" ]
+uri = "https://safe-core.safeapp.workers.dev/payments/webhooks/shopify"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_audit_events,read_customer_events,read_cart_transforms,write_cart_transforms,read_customers,write_customers,read_customer_merge,write_customer_merge,read_delivery_customizations,write_delivery_customizations,read_files,write_files,read_fulfillments,write_fulfillments,read_legal_policies,read_locales,write_locales,write_locations,read_locations,read_orders,write_orders,read_payment_terms,write_payment_terms,read_payment_customizations,write_payment_customizations,read_product_listings,read_products,write_products,read_publications,write_publications,write_reports,read_reports,read_resource_feedbacks,write_resource_feedbacks,read_returns,write_returns,read_shopify_payments_accounts,read_shopify_payments_payouts,read_shopify_payments_disputes,read_store_credit_account_transactions,write_store_credit_account_transactions,read_store_credit_accounts"
+optional_scopes = [ ]
+use_legacy_install_flow = false
+
+[auth]
+redirect_urls = [
+  "https://safe.gadget.app/api/connections/auth/shopify/callback",
+  "https://safe--development.gadget.app/api/connections/auth/shopify/callback",
+  "https://app.safe.app",
+  "https://dev.safe.app",
+  "https://app.safe.app/callback/shopify",
+  "https://app.safe.app/login-with-tokens",
+  "https://dev.safe.app/callback/shopify",
+  "https://dev.safe.app/login-with-tokens",
+  "https://nightly.safe.app/callback/shopify",
+  "https://nightly.safe.app/login-with-tokens"
+]

@@ -1,0 +1,51 @@
+#safeapp-desktop-redirect {
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: 1px solid #8f8f8f;
+    color: black;
+    transition: box-shadow 0.3s ease-in-out;
+    width: 100px;
+    text-align: center;
+  }
+  
+  #safeapp-desktop-redirect-green {
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: 1px solid #8f8f8f;
+    background-color: #04b841;
+    color: white;
+    transition: box-shadow 0.3s ease-in-out;
+    width: 100px;
+    text-align: center;
+  }
+  
+  #safeapp-desktop-redirect:hover {
+    box-shadow: 0 0px 8px 0 rgba(0,0,0,0.2), 0 0px 8px 0 rgba(0,0,0,0.19);
+    text-decoration: none;
+  }
+  
+  #safeapp-desktop-redirect-green:hover {
+    box-shadow: 0 0px 8px 0 rgba(0,0,0,0.2), 0 0px 8px 0 rgba(0,0,0,0.19);
+    text-decoration: none;
+  }
+  
+  #safeapp-phone-redirect {
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: 1px solid #8f8f8f;
+    color: white;
+    transition: box-shadow 0.3s ease-in-out;
+    background-color: #0e5fe3;
+    width: 200px;
+    text-align: center;
+  }
+  
+  #safeapp-phone-redirect:disabled {
+    color: #6e6e6e;
+  }
+  
+  #safeapp-phone-redirect:hover {
+    box-shadow: 0 0px 8px 0 rgba(0,0,0,0.2), 0 0px 8px 0 rgba(0,0,0,0.19);
+    text-decoration: none;
+  }
+  
