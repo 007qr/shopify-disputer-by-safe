@@ -7,6 +7,9 @@ export default defineConfig({
     port: 3000,
     strictPort: true,
     host: true,
+    hmr: {
+      overlay: false,
+    },
     headers: {
       "Content-Security-Policy":
         "frame-ancestors https://*.myshopify.com https://admin.shopify.com;",
